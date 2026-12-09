@@ -70,7 +70,7 @@ def root():
 
 @app.get("/health")
 def health():
-    return {"status": "ok", "modelo": MODEL_PATH, "version": "1.0.0"}
+    return {"status": "ok", "modelo": MODEL_PATH, "version": "1.0.1"}
 
 
 @app.post("/predict")
